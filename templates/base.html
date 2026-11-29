@@ -77,7 +77,7 @@
     <link rel="token_endpoint" href="https://tokens.indieauth.com/token">
     {% endif %}
 
-    <link rel="stylesheet" type="text/css" href="{{SITEURL}}/theme/bundle-SHORTSHA1-8514b4a.css">
+    <link rel="stylesheet" type="text/css" href="{{SITEURL}}/theme/bundle-SHORTSHA1-25fd1f0.css">
 </head>
 <body>
 <!--[if lt IE 7]>
@@ -188,7 +188,7 @@
 
                 {% if READINGS %}
                 <div class="uk-panel uk-panel-box">
-                    <a href="{{ SITEURL }}/past_readings.html">
+                    <a href="{{ SITEURL }}/past_readings.html" class="clickable">
                         <h2 class="uk-panel-title">En ce moment je lis</h2>
                         <img class="uk-thumbnail" src="{{ READINGS[0]['img_url'] }}" alt="{{ READINGS[0]['description'] }}" title="{{ READINGS[0]['description'] }}">
                     </a>
@@ -197,7 +197,7 @@
 
                 {% if LISTENINGS %}
                 <div class="uk-panel uk-panel-box">
-                    <a href="{{ SITEURL }}/past_listenings.html">
+                    <a href="{{ SITEURL }}/past_listenings.html" class="clickable">
                         <h2 class="uk-panel-title">En ce moment j'écoute</h2>
                         <img class="uk-thumbnail" src="{{ LISTENINGS[0]['img_url'] }}" alt="{{ LISTENINGS[0]['description'] }}" title="{{ LISTENINGS[0]['description'] }}">
                     </a>
@@ -348,7 +348,7 @@
             <li class="uk-nav-divider"></li>
             <li class="uk-nav-header">En ce moment je lis</li>
             <div class="uk-panel">
-                <a href="{{ SITEURL }}/past_readings.html">
+                <a href="{{ SITEURL }}/past_readings.html" class="clickable">
                     <img class="uk-thumbnail" src="{{ READINGS[0]['img_url'] }}" alt="{{ READINGS[0]['description'] }}" title="{{ READINGS[0]['description'] }}">
                 </a>
             </div>
@@ -358,7 +358,7 @@
             <li class="uk-nav-divider"></li>
             <li class="uk-nav-header">En ce moment j'écoute</li>
             <div class="uk-panel">
-                <a href="{{ SITEURL }}/past_listenings.html">
+                <a href="{{ SITEURL }}/past_listenings.html" class="clickable">
                     <img class="uk-thumbnail" src="{{ LISTENINGS[0]['img_url'] }}" alt="{{ LISTENINGS[0]['description'] }}" title="{{ LISTENINGS[0]['description'] }}">
                 </a>
             </div>
